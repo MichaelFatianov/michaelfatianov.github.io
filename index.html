@@ -2,189 +2,393 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8" />
-    <title>Михаил Фатьянов — Unity разработчик</title>
-    <link rel="stylesheet" href="assets/styles.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#070910" />
+    <meta name="description" content="Михаил Фатьянов — Unity Engineer. UI, архитектура, оптимизация, шейдеры и AI-ассистированная разработка. 4+ года опыта." />
+    <title>Михаил Фатьянов — Unity Engineer</title>
+    <link rel="stylesheet" href="assets/fonts.css?v=4" />
+    <link rel="stylesheet" href="assets/styles.css?v=15" />
+    <script>document.documentElement.classList.add('js');</script>
+    <script defer src="assets/ghost-fibers.js?v=3"></script>
+    <script defer src="assets/site.js?v=3"></script>
 </head>
 <body>
+<div id="bg" aria-hidden="true"><canvas id="bg-canvas"></canvas></div>
+<div class="bg-veil" aria-hidden="true"></div>
+<div class="spotlight" aria-hidden="true"></div>
+
 <header class="navbar">
-    <nav>
+    <nav aria-label="Основная навигация">
         <ul>
             <li><a href="#about">Обо мне</a></li>
-            <li><a href="#skills">Навыки</a></li>
-            <li><a href="#projects">Проекты</a></li>            
+            <li><a href="#skills">Стек</a></li>
+            <li><a href="#projects">Проекты</a></li>
             <li><a href="#contact">Контакты</a></li>
         </ul>
     </nav>
 </header>
-<div class ="caption">
-    <h1>Привет, я Михаил Фатьянов</h1>
-    <h2>Unity разработчик</h2>
-</div>
-<h2 class="block-header">Обо мне:</h2>
-<section id="about">
-    <div class="list-block">
-        <div class="about-text">
-            <p>Работал над разными типами проектов: от казуальных игр до промышленных приложений.
-                Основной интерес — архитектура, производительность и масштабируемость систем.
-                Нравится разбираться в сложных задачах и находить для них простые решения.
-            </p> 
-            <p><b>Опыт:</b> 4+ года</p>
-            <p><b>Хобби:</b> игры, GameDev, CGI, программирование</p>
-        </div>  
-        <div class ="about-image">            
-            <img src="assets/images/photo.jpg" alt="Me">            
-        </div> 
+
+<main>
+    <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-inner">
+            <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Unity Engineer · 4+ года</p>
+            <h1 id="hero-title">
+                <span class="hello">Привет, я</span>
+                <span class="grad">Михаил Фатьянов</span>
+            </h1>
+            <p class="hero-lead">Делаю Unity-проекты целиком: UI, архитектура, оптимизация, шейдеры.</p>
+            <ul class="tech-chips" aria-label="Технологии">
+                <li class="chip">C#</li>
+                <li class="chip">UI Toolkit</li>
+                <li class="chip">Zenject / VContainer</li>
+                <li class="chip">LeoECS</li>
+                <li class="chip">ShaderGraph</li>
+                <li class="chip">DOTween</li>
+            </ul>
+            <div class="capabilities">
+                <article class="capability">
+                    <span class="cap-num">01</span>
+                    <h3>UI под ключ</h3>
+                    <p>UI Toolkit и Legacy UI, анимации, экраны с нуля.</p>
+                </article>
+                <article class="capability">
+                    <span class="cap-num">02</span>
+                    <h3>Архитектура</h3>
+                    <p>DI, ECS, рефакторинг легаси и масштабируемые системы.</p>
+                </article>
+                <article class="capability">
+                    <span class="cap-num">03</span>
+                    <h3>Производительность</h3>
+                    <p>Профайлинг, MeshCombiner, шейдеры и графика.</p>
+                </article>
+            </div>
+            <div class="hero-actions">
+                <a class="btn btn--primary" href="#projects">Смотреть проекты</a>
+                <a class="btn" href="#contact">Связаться</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="shell">
+            <div class="section-head reveal">
+                <span class="section-index">01</span>
+                <h2>Обо мне</h2>
+                <span class="section-rule" aria-hidden="true"></span>
+            </div>
+            <div class="about card reveal">
+                <div class="about-text">
+                    <p>Unity-разработчик с 4+ годами опыта. Работал с казуальными играми, мобильными релизами и промышленными приложениями — от прототипа до поддержки.</p>
+                    <p><b>Специализация:</b> UI (UI Toolkit, Legacy UI), архитектура (Zenject/VContainer, LeoECS, рефакторинг легаси), производительность и графика (профайлинг, оптимизация мешей, ShaderGraph).</p>
+                    <p><b>AI-ассистированная разработка:</b> использую AI-инструменты и агентов — код, рефакторинг, разбор задач.</p>
+                    <p><b>Опыт:</b> 4+ года</p>
+                    <p><b>Хобби:</b> игры, GameDev, CGI, программирование</p>
+                </div>
+                <div class="portrait">
+                    <img src="assets/images/photo.jpg" width="1092" height="1473" alt="Михаил Фатьянов" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="shell">
+            <div class="section-head reveal">
+                <span class="section-index">02</span>
+                <h2>Стек</h2>
+                <span class="section-rule" aria-hidden="true"></span>
+            </div>
+            <div class="stack card reveal">
+                <div class="stack-row">
+                    <span class="stack-label">База</span>
+                    <ul class="stack-chips">
+                        <li>Unity</li>
+                        <li>C#</li>
+                        <li>Git</li>
+                    </ul>
+                </div>
+                <div class="stack-row">
+                    <span class="stack-label">UI</span>
+                    <ul class="stack-chips">
+                        <li>UI Toolkit</li>
+                        <li>Legacy UI</li>
+                        <li>DOTween</li>
+                        <li>Timeline</li>
+                        <li>Skeletal Animation</li>
+                    </ul>
+                </div>
+                <div class="stack-row">
+                    <span class="stack-label">Архитектура</span>
+                    <ul class="stack-chips">
+                        <li>Zenject</li>
+                        <li>VContainer</li>
+                        <li>LeoECS</li>
+                        <li>Рефакторинг легаси</li>
+                    </ul>
+                </div>
+                <div class="stack-row">
+                    <span class="stack-label">Производительность</span>
+                    <ul class="stack-chips">
+                        <li>Профайлинг</li>
+                        <li>Оптимизация мешей</li>
+                        <li>ShaderGraph</li>
+                        <li>Графика</li>
+                    </ul>
+                </div>
+                <div class="stack-row">
+                    <span class="stack-label">AI</span>
+                    <ul class="stack-chips">
+                        <li>AI-ассистированная разработка</li>
+                        <li>AI-агенты</li>
+                    </ul>
+                </div>
+                <div class="stack-row">
+                    <span class="stack-label">Дополнительно</span>
+                    <ul class="stack-chips">
+                        <li>Vosk</li>
+                        <li>Backend</li>
+                        <li>Blender</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="shell">
+            <div class="section-head reveal">
+                <span class="section-index">03</span>
+                <h2>Проекты</h2>
+                <span class="section-rule" aria-hidden="true"></span>
+            </div>
+            <p class="section-intro reveal">Мобильные релизы, промышленный софт и технические пет-проекты.</p>
+
+            <article class="project card reveal">
+                <div class="project-head">
+                    <h3>Animi Strike: Evolve &amp; Survive</h3>
+                    <span class="badge">Mobile · Survivors</span>
+                </div>
+                <p class="project-summary">Мобильная игра в жанре survivors. Отвечал за UI-слой: экраны, анимации и рефакторинг легаси.</p>
+                <div class="project-stack">
+                    <span class="stack-label">Стек</span>
+                    <ul class="stack-chips">
+                        <li>C#</li>
+                        <li>Unity</li>
+                        <li>UI Toolkit</li>
+                        <li>Timeline</li>
+                        <li>DOTween</li>
+                    </ul>
+                </div>
+                <h4>Результат</h4>
+                <ul>
+                    <li>Сверстал 4 ключевых экрана с нуля на UI Toolkit, остальные UI-экраны модернизировал.</li>
+                    <li>Отрефакторил легаси-код UI-систем — упростил поддержку и развитие интерфейса.</li>
+                    <li>Добавил интерактивные компоненты и анимации (Timeline + кастомный tween-плагин).</li>
+                </ul>
+                <div class="gallery gallery--tall">
+                    <figure>
+                        <img src="assets/images/animi_strike_ss_01.png" width="392" height="869" alt="Экран инвентаря Animi Strike" loading="lazy" />
+                        <figcaption>Экран инвентаря</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="assets/images/animi_strike_ss_02.png" width="390" height="866" alt="Главное меню Animi Strike" loading="lazy" />
+                        <figcaption>Главное меню</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="assets/images/animi_strike_ss_03.png" width="389" height="869" alt="Игровой процесс Animi Strike" loading="lazy" />
+                        <figcaption>Игровой процесс</figcaption>
+                    </figure>
+                </div>
+                <div class="links">
+                    <span class="links-label">Ресурсы</span>
+                    <a class="link-pill" href="https://www.youtube.com/shorts/v3qgrOz-Goc">Промо</a>
+                </div>
+            </article>
+
+            <article class="project card reveal">
+                <div class="project-head">
+                    <h3>GedoTab</h3>
+                    <span class="badge badge--warning" title="Проект под NDA">NDA</span>
+                </div>
+                <p class="project-summary">Планшетный редактор для проектирования трубопроводов: нодовый редактор, математическая модель и отправка данных на сервер.</p>
+                <div class="project-stack">
+                    <span class="stack-label">Стек</span>
+                    <ul class="stack-chips">
+                        <li>C#</li>
+                        <li>Unity</li>
+                        <li>MeshCombiner</li>
+                        <li>NFC</li>
+                        <li>Backend</li>
+                    </ul>
+                </div>
+                <h4>Результат</h4>
+                <ul>
+                    <li>Разработал MeshCombiner — оптимизацию мешей, снизившую количество draw call на мобильных устройствах.</li>
+                    <li>Собрал сериализацию, хранение и отправку математической модели трубопровода на сервер.</li>
+                    <li>Сделал авторизацию по NFC-карте.</li>
+                </ul>
+                <h4>Роли</h4>
+                <ul class="role-list">
+                    <li><b>Unity Team Lead.</b> Руководил небольшой группой Unity-разработчиков: поддержка проекта, фикс багов, доработки и подготовка к релизу.</li>
+                    <li><b>Руководитель отдела SysAdmin / DevOps.</b> Руководил системными администраторами и DevOps-направлением — отдельно от Unity-команды.</li>
+                </ul>
+                <div class="gallery">
+                    <figure>
+                        <img src="assets/images/gedo-tablet.png" width="636" height="868" alt="Планшетная версия приложения GedoTab" loading="lazy" />
+                        <figcaption>Планшетная версия приложения GedoTab</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="assets/images/gedo-laptop.png" width="862" height="495" alt="PC версия приложения GedoTab" loading="lazy" />
+                        <figcaption>PC версия приложения GedoTab</figcaption>
+                    </figure>
+                </div>
+                <div class="links">
+                    <span class="links-label">Ресурсы</span>
+                    <a class="link-pill" href="https://gedocorp.ru/">Сайт-презентация</a>
+                </div>
+            </article>
+
+            <article class="project card reveal">
+                <div class="project-head">
+                    <h3>Audio Visualization</h3>
+                    <span class="badge">Pet project · Shaders</span>
+                </div>
+                <p class="project-summary">Пет-проект: визуализация аудио в реальном времени. Спектр сигнала управляет 3D-сценой и шейдерами ShaderGraph.</p>
+                <div class="project-stack">
+                    <span class="stack-label">Стек</span>
+                    <ul class="stack-chips">
+                        <li>C#</li>
+                        <li>Unity</li>
+                        <li>ShaderGraph</li>
+                        <li>Audio Spectrum</li>
+                        <li>3D</li>
+                    </ul>
+                </div>
+                <h4>Результат</h4>
+                <ul>
+                    <li>Реализовал спектральный анализ аудиопотока и разложил сигнал по частотным полосам.</li>
+                    <li>Передал амплитуды полос в 3D-объекты и параметры ShaderGraph-материалов.</li>
+                    <li>Собрал сцену, где геометрия, цвет и свечение реагируют на музыку в реальном времени.</li>
+                </ul>
+                <figure class="solo">
+                    <img src="assets/gifs/audiovisualisation-demo.gif" width="480" height="270" alt="Демонстрация аудиовизуализации" loading="lazy" />
+                    <figcaption>Аудиовизуализация в работе</figcaption>
+                </figure>
+                <div class="links">
+                    <span class="links-label">Ресурсы</span>
+                    <a class="link-pill" href="https://www.youtube.com/watch?v=grpixQeeDiQ">YouTube</a>
+                    <a class="link-pill" href="https://github.com/MichaelFatianov/AudioVisualization">GitHub</a>
+                </div>
+            </article>
+
+            <article class="project card reveal">
+                <div class="project-head">
+                    <h3>Jelly Swipe</h3>
+                    <span class="badge">Mobile · Arcade</span>
+                    <span class="badge badge--muted">Проект закрыт</span>
+                </div>
+                <p class="project-summary">Казуальная аркада со свайповым управлением по мотивам Tomb of the Mask. Пришёл на 2D-прототип и довёл игру до 3D-релиза в Google Play.</p>
+                <div class="project-stack">
+                    <span class="stack-label">Стек</span>
+                    <ul class="stack-chips">
+                        <li>C#</li>
+                        <li>Unity</li>
+                        <li>3D</li>
+                        <li>Mobile</li>
+                        <li>Google Play</li>
+                    </ul>
+                </div>
+                <h4>Результат</h4>
+                <ul>
+                    <li>Перевёл визуал с 2D на 3D: заменил графику и адаптировал сцены под новый вид.</li>
+                    <li>Исправил большое количество багов и стабилизировал геймплей.</li>
+                    <li>Подготовил проект к релизу и выпустил игру в Google Play.</li>
+                </ul>
+                <figure class="solo solo--tall">
+                    <img src="assets/gifs/jellyswipe-demo.gif" width="480" height="1068" alt="Демонстрация геймплея Jelly Swipe" loading="lazy" />
+                    <figcaption>Демонстрация геймплея Jelly Swipe</figcaption>
+                </figure>
+            </article>
+
+            <article class="project card reveal">
+                <div class="project-head">
+                    <h3>Ocean Nomad: Survival Simulator</h3>
+                    <span class="badge">Mobile · Survival</span>
+                </div>
+                <p class="project-summary">Мобильная игра-выживание: крафт, защита от врагов в океане, строительство плота. На Google Play &gt;100 млн загрузок.</p>
+                <div class="project-stack">
+                    <span class="stack-label">Стек</span>
+                    <ul class="stack-chips">
+                        <li>C#</li>
+                        <li>Unity</li>
+                        <li>Mobile</li>
+                        <li>Gameplay</li>
+                    </ul>
+                </div>
+                <h4>Результат</h4>
+                <ul>
+                    <li>Участвовал в разработке прототипа и первых обновлений.</li>
+                </ul>
+                <figure class="solo">
+                    <img src="assets/images/raft-ss.png" width="2560" height="1183" alt="Скриншот Ocean Nomad: Survival Simulator" loading="lazy" />
+                    <figcaption>Промо Ocean Nomad: Survival Simulator</figcaption>
+                </figure>
+                <div class="links">
+                    <span class="links-label">Ресурсы</span>
+                    <a class="link-pill" href="https://play.google.com/store/apps/details?id=ocean.nomad.survival.simulator">Play Store</a>
+                </div>
+            </article>
+
+            <article class="project card reveal">
+                <div class="project-head">
+                    <h3>PockeMem</h3>
+                    <span class="badge">Game Jam · 2022</span>
+                </div>
+                <p class="project-summary">Юмористичный квест для Siberian Game Jam 2022 (команда MFG): выбраться из комнаты с помощью случайных предметов. 4-е место в Best Innovation.</p>
+                <div class="project-stack">
+                    <span class="stack-label">Стек</span>
+                    <ul class="stack-chips">
+                        <li>C#</li>
+                        <li>Unity</li>
+                        <li>Game Jam</li>
+                    </ul>
+                </div>
+                <h4>Результат</h4>
+                <ul>
+                    <li>Реализовал игру за 72 часа в составе команды MFG.</li>
+                </ul>
+                <div class="gallery">
+                    <figure>
+                        <img src="assets/images/pockemem-ss.png" width="1533" height="857" alt="Скриншот из игры PockeMem" loading="lazy" />
+                        <figcaption>Скриншот из игры PockeMem</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="assets/gifs/pockemem-demo.gif" width="480" height="270" alt="Геймплей PockeMem" loading="lazy" />
+                        <figcaption>Демо PockeMem</figcaption>
+                    </figure>
+                </div>
+                <div class="links">
+                    <span class="links-label">Ресурсы</span>
+                    <a class="link-pill" href="https://kr1zaril.itch.io/pockemem">itch.io</a>
+                </div>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer id="contact" class="section">
+    <div class="shell">
+        <div class="contact card reveal">
+            <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Открыт к диалогу</p>
+            <h2>Контакты</h2>
+            <a class="contact-mail" href="mailto:mishafatianov@gmail.com">mishafatianov@gmail.com</a>
+            <div class="contact-links">
+                <a class="link-pill" href="https://github.com/MichaelFatianov">GitHub</a>
+                <a class="link-pill" href="https://t.me/BlindingRed">Telegram</a>
+            </div>
+            <p class="copyright">© 2026 Михаил Фатьянов</p>
+        </div>
     </div>
-</section>
-
-<section id="skills">
-    <h2 class="block-header">Навыки:</h2>
-    <div class="list-block">
-        <h3>🎮 Unity</h3>
-        <ul>
-            <li>DI контейнеры: Zenject, VContainer</li>
-            <li>ECS фреймворки: LeoECS</li>
-            <li>Интерфейс: Legacy Unity UI, UI Toolkit</li>
-            <li>Анимация: DOTween, Timeline, Skeletal Animation</li>
-            <li>Работа с распознаванием голоса - Vosk</li>
-            <li>Оптимизация производительности, профайлинг графики и кода</li>
-            <li>Работа с шейдерами, ShaderGraph</li>            
-        </ul>
-    </div>     
-    
-    <div class="list-block">
-        <h3>📚 Другие навыки</h3>
-        <ul>
-            <li>Работа с Git</li>
-            <li>Работа с серверами и Backend для игр</li>           
-            <li>3D моделирование в Blender</li>         
-        </ul>
-    </div>
-</section>
-<section id="projects">
-    <h2 class="block-header">Проекты:</h2>
-
-    <div class="project">
-        <h3>Animi Strike: Evolve & Survive</h3>
-        <h4><b>Описание:</b></h4>
-        <p>Мобильная игра в жанре Survivors</p>
-        <p></p>
-        <ul>
-            <li>Разрабатывал и дорабатывал UI на базе UI Toolkit.</li>
-            <li>Сверстал 4 ключевых экрана с нуля и модернизировал большую часть существующих UI экранов</li>
-            <li>Производил рефакторинг легаси кода для UI систем</li>           
-            <li>Интегрировал интерактивные UI-компоненты и систему анимаций (Timeline + кастомный tween-плагин).</li>           
-        </ul>
-        <figure class="tall">
-            <img src="assets/images/animi_strike_ss_01.png" alt="Animi Strike Inventory Screen">
-            <figcaption>Экран инвентаря</figcaption>
-        </figure>
-        <figure class="tall">
-            <img src="assets/images/animi_strike_ss_02.png" alt="Animi Strike Main Menu">
-            <figcaption>Главное меню</figcaption>
-        </figure> 
-        <figure class="tall">
-            <img src="assets/images/animi_strike_ss_03.png" alt="Animi Strike Gameplay">
-            <figcaption>Игровой процесс</figcaption>
-        </figure>
-        <p>Ресурсы:</p>
-        <p><a href="https://www.youtube.com/shorts/v3qgrOz-Goc">🔗 Промо</a></p>
-    </div>
-    
-    <div class="project">
-        <h3>GedoTab</h3>
-        <span class="warning">Проект под NDA</span>        
-        <h4><b>Описание:</b></h4>        
-        <p>Нодовый редактор, работающий на планшете, для составления чертежа трубопровода и редактирования его параметров</p>
-        <p></p>
-        <ul>            
-            <li>Разработал систему оптимизации мешей - MeshCombiner, которая значительно уменьшала кол-во вызовов draw call на мобильных устройствах.</li>
-            <li>Разработал систему сериализации, хранения и отправки на сервер математической модели трубопровода.</li>
-            <li>Разработал систему авторизации с возможностью войти в приложение, используя NFC карту.</li>
-            <li>Руководил подразделением поддержки и сопровождения проекта.</li>
-        </ul>
-
-        <figure>
-            <img src="assets/images/gedo-tablet.png" alt="GedoTab Tablet version">
-            <figcaption>Планшетная версия приложения GedoTab</figcaption>
-        </figure>
-        <figure>
-            <img src="assets/images/gedo-laptop.png" alt="GedoTab PC version">
-            <figcaption>PC версия приложения GedoTab</figcaption>
-        </figure>
-        <p>Ресурсы:</p>
-        <p><a href="https://gedocorp.ru/">🔗 Сайт-презентация</a></p>
-    </div>
-
-    <div class="project">        
-        <h3>Audio Visualization</h3>
-        <h4><b>Описание:</b></h4>
-        <p>Мой технический пет-проект, визуализирующий аудиосигнал в реальном времени через 3D-объекты. Динамичная сцена, изменяющаяся под музыку с помощью спектрального анализа и ShaderGraph.</p>
-        <figure>
-            <img src="assets/gifs/audiovisualisation-demo.gif" alt="Audio Visualisation Demo">
-            <figcaption>Аудиовизуализация в работе</figcaption>
-        </figure>       
-        <p>Ресурсы:</p>
-        <p><a href="https://www.youtube.com/watch?v=grpixQeeDiQ">🔗 YouTube</a></p>
-        <p><a href="https://github.com/MichaelFatianov/AudioVisualization">🔗 GitHub</a></p>
-    </div>    
-
-    <div class="project">
-        <h3>Jelly Swipe</h3>        
-        <h4><b>Описание:</b></h4>
-        <p>Казуальная аркада, интерпретация игры Tomb of the Mask.</p>
-
-        <ul>
-            <li>Пришел на проект, когда он был 2D прототипом. Заменил графику на 3D, исправил множество багов и довёл проект до релиза в Google Play.</li>          
-        </ul>        
-        <p class="warning">Проект закрыт</p>        
-        <figure class="tall">
-            <img  src="assets/gifs/jellyswipe-demo.gif" alt="Jelly Swipe Demo">
-            <figcaption>Демонстрация геймплея Jelly Swipe</figcaption>
-        </figure>
-    </div>
-
-    <div class="project">
-        <h3>Ocean Nomad: Survival Simulator</h3>
-        <h4><b>Описание:</b></h4>
-        <p>Мобильная игра-выживание: крафт, защита от врагов в океане, строительство плота. На Google Play >100 млн загрузок.</p>
-        <ul>
-            <li>Участвовал в разработке прототипа и первых обновлений.</li>
-        </ul>       
-        <figure>
-            <img  src="assets/images/raft-ss.png" alt="Raft Survival screenshot">
-            <figcaption>Промо Ocean Nomad: Survival Simulator</figcaption>
-        </figure>
-        <p>Ресурсы:</p>
-        <p><a href="https://play.google.com/store/apps/details?id=ocean.nomad.survival.simulator">🔗 Play Store</a></p>
-    </div>
-
-    <div class="project">
-        <h3>PockeMem</h3>
-        <h4><b>Описание:</b></h4>
-        <p>Игра, созданная на Siberian Game Jam 2022 (команда MFG).</p> 
-        <p>Юмористичный квест, где игроку предстоит выбраться из комнаты с помощью случайных предметов. Игра получила 4‑е место в категории Best Innovation.</p>
-
-        <ul>
-            <li>Реализовал проект за 72 часа.</li>
-        </ul>
-        <p></p>
-        <figure>
-            <img src="assets/images/pockemem-ss.png" alt="PockeMem screenshot">
-            <figcaption>Скриншот из игры PockeMem</figcaption>
-        </figure>
-        <figure>
-            <img src="assets/gifs/pockemem-demo.gif" alt="PockeMem gameplay">
-            <figcaption>Демо PockeMem</figcaption>
-        </figure>
-        <p>Ресурсы:</p>
-        <p><a href="https://kr1zaril.itch.io/pockemem">🔗 itch.io</a></p>
-    </div>
-</section>
-
-<footer id="contact">
-    <p>📫 Контакты: <a href="mailto:mishafatianov@gmail.com">mishafatianov@gmail.com</a> | <a href="https://github.com/MichaelFatianov">GitHub</a> | <a href="https://t.me/BlindingRed">Telegram</a></p>
 </footer>
 </body>
 </html>
